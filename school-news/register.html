@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ลงทะเบียน - THONBURIBOY News</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #ffffff;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .register-container {
+      background-color: #1a1a1a;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+      width: 100%;
+      max-width: 400px;
+      border: 1px solid #333;
+    }
+    .register-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #ffffff;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+      color: #cccccc;
+    }
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #333;
+      border-radius: 5px;
+      background-color: #262626;
+      color: #ffffff;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+    .form-group input:focus, .form-group select:focus {
+      border-color: #c70606;
+      outline: none;
+    }
+    .btn-submit {
+      width: 100%;
+      padding: 12px;
+      background-color: #af2222;
+      color: #121212;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.2s;
+      margin-top: 10px;
+    }
+    .btn-submit:hover {
+      background-color: #e6b800;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="register-container">
+    <h2>ฟอร์มลงทะเบียน</h2>
+    
+    <form onsubmit="alert('ลงทะเบียนสำเร็จ!'); window.location.href='index.html'; return false;">
+      <div class="form-group">
+        <label>ชื่อจริง - นามสกุล</label>
+        <input type="text" placeholder="กรอกชื่อและนามสกุลของคุณ" required>
+      </div>
+
+      <div class="form-group">
+        <label>ชั้น</label>
+        <select required>
+          <option value="" disabled selected> เลือกชั้นเรียน </option>
+          <option value="5/1">5/1</option>
+          <option value="5/2">5/2</option>
+          <option value="5/3">5/3</option>
+          <option value="11/4">11/4</option>
+          <option value="11/5">11/5</option>
+          <option value="6/1">6/1</option>
+          <option value="6/2">6/2</option>
+          <option value="6/3">6/3</option>
+          <option value="12/4">12/4</option>
+          <option value="12/5">12/5</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>กลุ่ม</label>
+        <input type="text" placeholder="เช่น กลุ่มอิสระบ้านก้อง / กลุ่ม ดาวแบด " required>
+      </div>
+
+      <button type="submit" class="btn-submit">ยืนยันการลงทะเบียน</button>
+    </form>
+  </div>
+
+</body>
+</html>

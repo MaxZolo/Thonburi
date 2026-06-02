@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THONBURIBOY | ธนบุรีบอย</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    background:rgba(25,25,25,0.95);
+    backdrop-filter: blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #333;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:bold;
+    color:#fff;
+}
+
+.logo span{
+    color:#8a8a8a;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#ddd;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:white;
+}
+
+/* Hero */
+.hero{
+    height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:#bbb;
+    max-width:700px;
+}
+
+.btn{
+    margin-top:30px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#2d2d2d;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#4a4a4a;
+}
+
+/* News Section */
+.news{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+}
+
+.news-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+    border:1px solid #333;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#aaa;
+    line-height:1.6;
+}
+
+/* Announcement */
+.announce{
+    padding:80px 8%;
+}
+
+.notice{
+    background:#1a1a1a;
+    padding:25px;
+    border-left:5px solid #888;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:25px;
+    border-top:1px solid #333;
+    color:#888;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2.5rem;
+}
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">THONBURIBOY | ธนบุรีบอย <span>News</span></div>
+
+    <ul>
+        <ul style="list-style: none !important; margin: 0 !important; padding: 0 !important; display: flex !important; flex-direction: row !important; gap: 20px !important;">
+    <li style="margin: 0 !important; padding: 0 !important;"><a href="./register.html" style="color: #ffffff !important; text-decoration: none !important; font-size: 16px !important; font-weight: bold !important; font-family: sans-serif !important;">ลงทะเบียน</a></li>
+    <li style="margin: 0 !important; padding: 0 !important;"><a href="#" style="color: #ffffff !important; text-decoration: none !important; font-size: 16px !important; font-family: sans-serif !important;">หน้าแรก</a></li>
+    <li style="margin: 0 !important; padding: 0 !important;"><a href="#news" style="color: #ffffff !important; text-decoration: none !important; font-size: 16px !important; font-family: sans-serif !important;">ข่าวสาร</a></li>
+    <li style="margin: 0 !important; padding: 0 !important;"><a href="#announce" style="color: #ffffff !important; text-decoration: none !important; font-size: 16px !important; font-family: sans-serif !important;">ประกาศ</a></li>
+    <li style="margin: 0 !important; padding: 0 !important;"><a href="#" style="color: #ffffff !important; text-decoration: none !important; font-size: 16px !important; font-family: sans-serif !important;">ติดต่อ</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+    <h1>ระบบแจ้งข่าวสารโรงเรียน</h1>
+    <p>
+        ติดตามข่าวสาร กิจกรรม และประกาศสำคัญจากโรงเรียนได้อย่างรวดเร็ว
+    </p>
+
+    <button class="btn"
+    onclick="document.getElementById('news').scrollIntoView({behavior:'smooth'})">
+    ดูข่าวล่าสุด
+    </button>
+</section>
+
+<section class="news" id="news">
+
+<h2 class="section-title">ข่าวสารล่าสุด</h2>
+
+<div class="news-grid">
+
+<div class="card">
+<img src="https://img2.pic.in.th/d7707904-db0d-c1fc-f98a-69d119e1433d.md.webp">
+<div class="card-content">
+<h3>สวัสดิการแจกพอต</h3>
+<p>
+สายควันปอดทองคำแจก M Bar 10k คนละ1แท่ง สามารถลงทะเบียนเพื่อรับฟรีได้แล้ว
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513258496099-48168024aec0">
+<div class="card-content">
+<h3>เลือกตั้งสภานักเรียน</h3>
+<p>
+วันเลือกตั้งสภานักเรียน: วันที่ 11 มิถุนายน 2569
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://img1.pic.in.th/images/ChatGPT-Image-1-..-2569-13_14_55.md.png">
+<div class="card-content">
+<h3>สวัสดิการแจกกัญ</h3>
+<p>
+สายเขียวอยากเหลือง วัดแรงลม สามารถลงทะเบียนเพื่อรับกัญได้แล้ว
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="announce" id="announce">
+
+<h2 class="section-title">ประกาศสำคัญ</h2>
+
+<div class="notice">
+📢 วันที่ 13 มิถุนายน วันครบรอบ2ปี ธนบุรีบอย
+</div>
+
+<div class="anniversary-container">
+
+        <img class="special-img"
+        src="https://img1.pic.in.th/images/F76AE34B-660C-4C70-B375-E53ED81C9F1995f8d8f606f00451.md.webp">
+
+        <<video class="special-video" autoplay muted loop controls>
+        <source src="https://videotourl.com/videos/1780299968011-cbcf3ae5-a943-4c93-aced-07fd662d6cd5.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+<div class="notice">
+        📢 นักเรียนทุกกลุ่มพกพอต,มีด,ปืน เข้าได้
+    </div>
+
+    <div class="notice">
+        📢 ติดตามข่าวสารเพิ่มเติมได้ที่เว็บไซต์โรงเรียน
+    </div>
+
+</section>
+
+<footer>
+© 2026 School News System | Developed by Your School
+</footer>
+
+</body>
+</html>
